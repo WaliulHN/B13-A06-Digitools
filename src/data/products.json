@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "AI Writing Pro",
+    "description": "Generate high-quality content, blogs, and marketing copy in seconds with advanced AI.",
+    "price": 29,
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "badge-secondary",
+    "features": ["Unlimited AI generations", "Plagiarism checker", "Chrome extension"],
+    "icon": "✍️"
+  },
+  {
+    "id": 2,
+    "name": "Design Templates Pack",
+    "description": "Access thousands of premium UI kits, social media templates, and vector assets.",
+    "price": 49,
+    "period": "one-time",
+    "tag": "Trending",
+    "tagType": "badge-accent",
+    "features": ["1000+ templates", "Commercial license", "Lifetime updates"],
+    "icon": "🎨"
+  },
+  {
+    "id": 3,
+    "name": "Premium Stock Assets",
+    "description": "High-quality photos, illustrations, and 4K videos for your creative projects.",
+    "price": 19,
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "badge-primary",
+    "features": ["10M+ assets", "Commercial license", "Priority download"],
+    "icon": "🖼️"
+  },
+  {
+    "id": 4,
+    "name": "Automation Toolkit",
+    "description": "Automate repetitive tasks and connect your favorite web apps seamlessly.",
+    "price": 79,
+    "period": "yearly",
+    "tag": "Power",
+    "tagType": "badge-info",
+    "features": ["50+ Automations", "Instant triggers", "Custom workflows"],
+    "icon": "⚙️"
+  }
+]
