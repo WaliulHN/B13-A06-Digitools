@@ -1,16 +1,21 @@
-# React + Vite
+# DigiTools - Personal Productivity Suite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### 📝 Description
+DigiTools is a sleek, modern, and highly responsive web application designed to help creators and professionals access premium digital tools, AI writing assets, and design templates. It features a toggleable catalog that allows users to seamlessly browse products and manage their shopping cart in one smooth interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 🚀 Technologies Used
+* **React** (Frontend Framework)
+* **Vite** (Fast Build Tool & Dev Server)
+* **Tailwind CSS** (Utility-First CSS for custom styling)
+* **DaisyUI** (Component library for rich UI accents)
+* **React Toastify** (Dynamic UI notifications)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### ✨ 3 Core Features
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Dual-View Product & Cart Toggle:** A smooth, state-managed pill toggle that lets users jump between looking at the active digital tools catalog and reviewing their current shopping cart.
+* **Smart Cart State Management:** Prevents duplicate purchases by alerting users if an item is already added, calculates real-time total prices, and handles smooth removal interactions.
+* **100% Mobile Responsive Layout:** Handcrafted with advanced Tailwind breakpoints and a clean mobile hamburger navigation drawer to look flawless on phones, tablets, and desktops alike.
