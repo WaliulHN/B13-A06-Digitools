@@ -125,7 +125,7 @@ export default function App() {
           </div>
         </div>
 
-        {/* Mobile Navigation Drawer */}
+       
         {mobileMenuOpen && (
           <div className="md:hidden bg-white border-b border-gray-100 px-6 py-4 space-y-3 font-medium text-slate-600">
             <a href="#" className="block hover:text-[#7C3AED]">Products</a>
@@ -141,7 +141,7 @@ export default function App() {
         )}
       </nav>
 
-      {/* 🎯 BANNER */}
+     
       <div className="max-w-7xl mx-auto px-6 md:px-16 py-12 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div className="order-2 md:order-1 text-center md:text-left">
           <span className="bg-purple-50 text-[#7C3AED] text-xs font-bold uppercase px-3 py-1 rounded-full inline-block">
@@ -168,7 +168,7 @@ export default function App() {
         </div>
       </div>
 
-      {/* 📊 STATS SECTION */}
+     
       <div className="bg-[#7C3AED] text-white py-12">
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-4 text-center">
           <div>
@@ -186,7 +186,7 @@ export default function App() {
         </div>
       </div>
 
-      {/* 🔄 MAIN SECTION & TOGGLING */}
+     
       <section className="py-12 md:py-20 px-6 md:px-16 max-w-7xl mx-auto">
         <div className="text-center mb-8 md:mb-12">
           <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-2">Premium Digital Tools</h2>
@@ -299,7 +299,7 @@ export default function App() {
         )}
       </section>
 
-      {/* 🪜 STEPS SECTION */}
+    
       <section className="py-12 md:py-20 bg-slate-50/50 px-6">
         <div className="max-w-6xl mx-auto text-center">
           <h2 className="text-2xl md:text-3xl font-extrabold mb-8 md:mb-12 text-slate-900">Get Started In 3 Steps</h2>
@@ -323,7 +323,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* 💰 PRICING SECTION */}
+      
       <section className="py-12 md:py-20 px-6">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-8 md:mb-12">
@@ -369,7 +369,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* 🚀 CALL TO ACTION (CTA) SECTION */}
+      
       <section className="bg-[#7C3AED] py-20 px-6">
         <div className="max-w-4xl mx-auto text-center text-white">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
@@ -395,7 +395,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* 🦶 FOOTER */}
+    
       <footer className="bg-[#0B132B] text-white pt-12 pb-6 px-6 md:px-16 mt-auto">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 mb-8">
